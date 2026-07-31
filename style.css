@@ -1,0 +1,754 @@
+@charset "UTF-8";
+
+/* ==========================
+   RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background: #f7f4f4;
+    color: #000;
+    font-family: "EB Garamond", serif;
+    overflow-x: hidden;
+}
+
+
+/* ==========================
+   HEADER
+========================== */
+
+
+header {
+
+    width: 100%;
+    min-height: 850px;
+
+    background-image:
+    url("ChatGPT Image 21 de jul. de 2026, 18_32_45.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding-bottom: 100px;
+
+}
+
+
+
+/* ==========================
+   MENU
+========================== */
+
+
+nav {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 90px;
+
+    padding: 10px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    z-index: 1000;
+
+    background: transparent;
+
+    transition:
+    .3s ease;
+
+}
+
+
+
+nav.scrolled {
+
+    background:
+    rgba(255,255,255,0.95);
+
+    backdrop-filter:
+    blur(10px);
+
+}
+
+
+
+nav img {
+
+    position: absolute;
+
+    left: 40px;
+
+    height: 70px;
+
+    width: auto;
+
+}
+
+
+
+nav a {
+
+    color: #faf7f2;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    padding: 10px;
+
+    transition: .3s;
+
+}
+
+
+
+nav.scrolled a {
+
+    color: #000;
+
+}
+
+
+
+nav a:hover {
+
+    color: #d62828;
+
+}
+
+
+
+/* ==========================
+   HERO
+========================== */
+
+
+#headers {
+
+    min-height: 100vh;
+
+    padding:
+
+    180px 20px 60px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    gap: 30px;
+
+}
+
+
+
+h3 {
+
+    color:
+
+    rgb(255,255,124);
+
+    font-family:
+
+    "Courgette",
+    cursive;
+
+    font-size: 30px;
+
+    font-weight: 400;
+
+}
+
+
+
+h2 {
+
+    color: white;
+
+    font-family:
+
+    "BJCree",
+    serif;
+
+    font-size: 90px;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+}
+
+
+
+.FontPizza {
+
+    font-family:
+
+    "Dancing Script",
+    cursive;
+
+    color:
+
+    rgb(255,255,124);
+
+}
+
+
+
+#headers p {
+
+    max-width: 800px;
+
+    color:white;
+
+    font-size:20px;
+
+    line-height:1.5;
+
+}
+
+
+
+#zap {
+
+    background:
+
+    #d62828;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px 25px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+
+#zap:hover {
+
+    transform:scale(1.05);
+
+}
+
+
+
+#zap img {
+
+    width:25px;
+
+    height:25px;
+
+}
+
+
+
+/* ==========================
+   TITULO DIFERENCIAIS
+========================== */
+
+
+.h2s {
+
+    margin-top:100px;
+
+    color:#000;
+
+    text-align:center;
+
+    font-family:
+
+    "Dancing Script",
+    cursive;
+
+    font-size:60px;
+
+    word-spacing:10px;
+
+}
+
+
+
+.FontPizza2 {
+
+    color:#B22222;
+
+}/* ==========================
+   CARDS
+========================== */
+
+
+.container {
+
+    width:90%;
+
+    max-width:1000px;
+
+    margin:100px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:stretch;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.container > div {
+
+    width:300px;
+
+    padding:30px;
+
+    background:#F0EBE0;
+
+    border-radius:15px;
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+
+
+.container > div:hover {
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 15px 30px rgba(0,0,0,.25);
+
+}
+
+
+
+.h3s {
+
+    text-align:center;
+
+    color:#d62828;
+
+    font-family:
+
+    "Dancing Script",
+    cursive;
+
+    font-size:35px;
+
+}
+
+
+
+.ps {
+
+    color:#555;
+
+    text-align:center;
+
+    font-size:18px;
+
+    line-height:1.5;
+
+}
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+
+footer {
+
+    background:#111;
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+
+
+.footer-container {
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+
+
+.footer-title {
+
+    color:white;
+
+    font-size:50px;
+
+    font-family:
+
+    "Dancing Script",
+    cursive;
+
+}
+
+
+
+footer p {
+
+    color:white;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+    margin:20px 0;
+
+}
+
+
+
+#zap-footer {
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 25px;
+
+    background:#d62828;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+}
+
+
+
+#zap-footer img {
+
+    width:25px;
+
+}
+
+
+
+.footer-info {
+
+    margin-top:40px;
+
+}
+
+
+
+/* ==========================
+   ANIMAÇÕES
+========================== */
+
+
+.container > div {
+
+    animation:
+
+    surgir .8s ease;
+
+}
+
+
+
+@keyframes surgir {
+
+    from {
+
+        opacity:0;
+
+        transform:
+
+        translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        transform:
+
+        translateY(0);
+
+    }
+
+}
+
+
+
+/* ==========================
+   TABLET
+========================== */
+
+
+@media(max-width:992px){
+
+
+    nav {
+
+        padding:10px 20px;
+
+        gap:10px;
+
+    }
+
+
+    nav img {
+
+        left:20px;
+
+        height:55px;
+
+    }
+
+
+    nav a {
+
+        font-size:14px;
+
+        margin:0;
+
+    }
+
+
+    h2 {
+
+        font-size:65px;
+
+    }
+
+
+    .container {
+
+        gap:25px;
+
+    }
+
+}
+
+
+
+/* ==========================
+   CELULAR
+========================== */
+
+
+@media(max-width:768px){
+
+
+    header {
+
+        min-height:750px;
+
+    }
+
+
+    nav {
+
+        height:auto;
+
+        min-height:80px;
+
+        flex-wrap:wrap;
+
+        padding:15px;
+
+    }
+
+
+    nav img {
+
+        position:static;
+
+        margin-bottom:10px;
+
+    }
+
+
+    nav a {
+
+        font-size:13px;
+
+        padding:5px;
+
+    }
+
+
+    #headers {
+
+        padding-top:180px;
+
+    }
+
+
+    h2 {
+
+        font-size:42px;
+
+        line-height:1.1;
+
+    }
+
+
+    h3 {
+
+        font-size:25px;
+
+    }
+
+
+    #headers p {
+
+        font-size:17px;
+
+    }
+
+
+    .h2s {
+
+        font-size:42px;
+
+        padding:0 20px;
+
+    }
+
+
+    .container {
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+    .container > div {
+
+        width:100%;
+
+        max-width:400px;
+
+    }
+
+
+    .footer-title {
+
+        font-size:40px;
+
+    }
+
+
+}
+
+
+
+/* ==========================
+   CELULARES PEQUENOS
+========================== */
+
+
+@media(max-width:480px){
+
+
+    h2 {
+
+        font-size:32px;
+
+    }
+
+
+    h3 {
+
+        font-size:22px;
+
+    }
+
+
+    #headers p {
+
+        font-size:15px;
+
+    }
+
+
+    .h2s {
+
+        font-size:34px;
+
+    }
+
+
+    nav a {
+
+        font-size:11px;
+
+    }
+
+}
